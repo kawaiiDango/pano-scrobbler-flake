@@ -5,18 +5,18 @@ Origin: pano-scrobbler
 Label: pano-scrobbler
 Suite: all
 Codename: all
-Date: Tue, 06 Oct 2026 15:13:33 UTC
+Date: Wed, 02 Dec 2026 15:12:05 UTC
 Architectures: amd64 arm64
 Components: main
 Description: pano-scrobbler APT repository
 SHA256:
- 55620b95e32dabdb31e04a325cd4aeb0b5d51680bd178275e237db2c440bd5d7 625 main/binary-amd64/Packages
- 5a192588126611da75b811b6b3dc18ca0af7713569fb6bd4d0b523a92b40f0ac 627 main/binary-arm64/Packages
+ b89ba46219f0168aaec162bbb5d8bd6ffa529029d695f89bf66681e3b2e93b22 625 main/binary-amd64/Packages
+ 2ce9b45bfa7807c68d04c0731d037b0dbb1b39c0314b32bf66a2a3bee92a90f4 627 main/binary-arm64/Packages
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRcuJb6ja8wOutfzk3bBnJay2khoAUCasUQHQAKCRDbBnJay2kh
-oDjbAP9qBlGNluvDeAzwbsU8fgZDATLj3xC7tRvxD06DDepQ0gEA9g4JOLvCuj/N
-7G5x8N+wa3dWdWBbzqxvR6LSBcc9kg8=
-=QP29
+iHUEARYKAB0WIQRcuJb6ja8wOutfzk3bBnJay2khoAUCaxA1RQAKCRDbBnJay2kh
+oLIaAPwIiTwI1HMrCYBfyBMkS51yTCoBNHADHL/lCQl0UDUghQEA9mqBuvnvQQmX
+NLvjyqqZG2c0EMCK59mfr2NZGh1IVQw=
+=D2Yj
 -----END PGP SIGNATURE-----

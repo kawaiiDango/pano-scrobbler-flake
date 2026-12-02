@@ -6,8 +6,8 @@
   outputs =
     { self, nixpkgs }:
     let
-      tag = "447";
-      version = "4.47";
+      tag = "448";
+      version = "4.48";
       supportedSystems = [
         "x86_64-linux"
         "aarch64-linux"
@@ -21,8 +21,8 @@
 
       # Update these hashes using 'nix store prefetch-file <url>'
       hashes = {
-        "x86_64-linux" = "sha256-PtI4fmw0kLUpynaSk+jD4LC0tsaMm8HlPkKpqjqSXHM=";
-        "aarch64-linux" = "sha256-Dxegbvxt5wgQ4pUOvRoGdXS1dq+USHlkd1CfaneEAoA=";
+        "x86_64-linux" = "sha256-Efby9lm8k9/mqetX3q+ZXXOVj5D6d43nR0Uv4YNLce0=";
+        "aarch64-linux" = "sha256-wWLcOrnKJkXLdjK5q4XsC92d06JIKjXmZbaGiAOtM2o=";
       };
     in
     {

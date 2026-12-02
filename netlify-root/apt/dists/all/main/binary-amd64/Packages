@@ -1,17 +1,17 @@
 Package: pano-scrobbler
-Version: 4.47
+Version: 4.48
 Architecture: amd64
 Maintainer: kawaiiDango <kawaiiDango@protonmail.com>
-Installed-Size: 153716
+Installed-Size: 145580
 Depends: dbus, libwebkitgtk-6.0-4
 Section: sound
 Priority: optional
 Homepage: https://github.com/kawaiiDango/pano-scrobbler
 Description: Feature packed cross-platform music tracker
 Filename: pool/main/p/pano-scrobbler/pano-scrobbler-linux-x64.deb
-Size: 47556656
-SHA256: 77d4d89243f89cd1cdacd2b89720eefda569a32c193bf3c8577dd053dd225c4e
-Filename: pool/main/p/pano-scrobbler/pano-scrobbler_4.47_amd64.deb
-Size: 47556656
-SHA256: 77d4d89243f89cd1cdacd2b89720eefda569a32c193bf3c8577dd053dd225c4e
+Size: 46155910
+SHA256: d28984bb1c1376a49c76605c44b338fabd662b6972325f4e84a35609926079e5
+Filename: pool/main/p/pano-scrobbler/pano-scrobbler_4.48_amd64.deb
+Size: 46155910
+SHA256: d28984bb1c1376a49c76605c44b338fabd662b6972325f4e84a35609926079e5
 
